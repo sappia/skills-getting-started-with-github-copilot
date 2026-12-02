@@ -1,0 +1,25 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Mergington WebApp",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"-m",
+				"uvicorn",
+				"src.app:app",
+				"--host",
+				"127.0.0.1",
+				"--port",
+				"8000",
+				"--reload",
+				"--reload-include",
+				"'src/static/*'"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
